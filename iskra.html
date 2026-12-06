@@ -20,20 +20,22 @@
   --muted:#6B3A3F;
 }
 *{box-sizing:border-box}
-html,body{margin:0;min-height:100%}
+html{margin:0;min-height:100%;background:var(--red)}
+body{margin:0;min-height:100%}
 body{
   min-height:100vh;min-height:100dvh;
-  background:radial-gradient(120% 80% at 50% 0%,#B8131F 0%,var(--red) 45%,var(--red-deep) 100%);
+  background:transparent;
   color:var(--cream);
   font-family:'Manrope',system-ui,sans-serif;
   display:flex;flex-direction:column;align-items:center;
   overflow-x:hidden;
 }
+body::before{content:"";position:fixed;inset:-50vh 0;z-index:-1;background:linear-gradient(180deg,var(--red) 0%,var(--red) 50vh,var(--red-deep) calc(100% - 50vh),var(--red-deep) 100%)}
 .sky{position:fixed;inset:0;pointer-events:none;z-index:0}
 .sky svg{position:absolute;opacity:.0;animation:twinkle 3.2s ease-in-out infinite}
 @keyframes twinkle{0%,100%{opacity:.15;transform:scale(.85)}50%{opacity:.9;transform:scale(1)}}
 
-.page{position:relative;z-index:1;width:100%;max-width:520px;padding:40px 22px 32px;display:flex;flex-direction:column;align-items:center;text-align:center;flex:1}
+.page{position:relative;z-index:1;width:100%;max-width:520px;padding:calc(40px + env(safe-area-inset-top)) 22px calc(96px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;text-align:center;flex:1}
 .brand{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:rgba(251,246,236,.82)}
 .brand b{color:var(--gold);font-weight:700}
 h1{font-family:'Oswald',sans-serif;font-weight:600;text-transform:uppercase;margin:22px 0 0;display:flex;flex-direction:column;gap:4px}
