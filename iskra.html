@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Твоё предсказание на 2027 год — Eagle Fitness Studio</title>
+<meta name="description" content="Новогоднее предсказание от Eagle Fitness Studio.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#A50F1A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#A50F1A;
+  --red-deep:#6E0A12;
+  --gold:#F6C453;
+  --cream:#FBF6EC;
+  --ink:#3B0A0E;
+  --muted:#6B3A3F;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{
+  min-height:100vh;min-height:100dvh;
+  background:radial-gradient(120% 80% at 50% 0%,#B8131F 0%,var(--red) 45%,var(--red-deep) 100%);
+  color:var(--cream);
+  font-family:'Manrope',system-ui,sans-serif;
+  display:flex;flex-direction:column;align-items:center;
+  overflow-x:hidden;
+}
+.sky{position:fixed;inset:0;pointer-events:none;z-index:0}
+.sky svg{position:absolute;opacity:.0;animation:twinkle 3.2s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.85)}50%{opacity:.9;transform:scale(1)}}
+
+.page{position:relative;z-index:1;width:100%;max-width:520px;padding:40px 22px 32px;display:flex;flex-direction:column;align-items:center;text-align:center;flex:1}
+.brand{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:rgba(251,246,236,.82)}
+.brand b{color:var(--gold);font-weight:700}
+h1{font-family:'Oswald',sans-serif;font-weight:600;text-transform:uppercase;margin:22px 0 0;display:flex;flex-direction:column;gap:4px}
+h1 .small{font-weight:500;font-size:clamp(18px,5vw,24px);letter-spacing:.28em;color:var(--gold)}
+h1 .big{font-size:clamp(46px,14vw,72px);line-height:.95;letter-spacing:.04em}
+
+.card{
+  position:relative;margin-top:34px;width:100%;
+  background:var(--cream);color:var(--ink);
+  border-radius:26px;padding:56px 26px 40px;
+  box-shadow:0 18px 50px rgba(60,5,10,.45);
+  opacity:0;transform:translateY(18px) scale(.97);
+  animation:rise .9s .35s cubic-bezier(.2,.8,.2,1) forwards;
+}
+.card::before{content:"";position:absolute;inset:10px;border:2px dashed rgba(165,15,26,.35);border-radius:18px;pointer-events:none}
+@keyframes rise{to{opacity:1;transform:none}}
+.card .star{position:absolute;top:-30px;left:50%;transform:translateX(-50%);width:60px;height:60px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(60,5,10,.35)}
+.label{font-family:'Oswald',sans-serif;font-weight:500;font-size:14px;letter-spacing:.24em;text-transform:uppercase;color:var(--red)}
+.text{margin:16px 0 0;font-size:clamp(21px,5.6vw,26px);line-height:1.38;font-weight:700;min-height:3.9em;display:flex;align-items:center;justify-content:center}
+.sign{margin:20px 0 0;font-size:14px;color:var(--muted);font-weight:500}
+
+.note{margin:26px 0 0;font-size:15px;line-height:1.5;color:rgba(251,246,236,.88);max-width:400px}
+.btns{margin-top:26px;display:flex;flex-direction:column;gap:12px;width:100%;max-width:360px}
+.btn{display:block;text-decoration:none;border-radius:999px;padding:15px 22px;font-weight:700;font-size:15px;letter-spacing:.06em}
+.btn.gold{background:var(--gold);color:var(--red-deep)}
+.btn.line{border:2px solid rgba(251,246,236,.6);color:var(--cream)}
+.btn:active{transform:scale(.98)}
+.foot{margin-top:auto;padding-top:34px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(251,246,236,.6)}
+</style>
+</head>
+<body>
+
+<div class="sky" id="sky" aria-hidden="true"></div>
+
+<main class="page">
+  <div class="brand">Eagle <b>✦</b> Fitness Studio</div>
+
+  <h1><span class="small">Твоё предсказание</span><span class="big">на 2027</span></h1>
+
+  <div class="card" role="region" aria-label="Предсказание">
+    <div class="star" aria-hidden="true">
+      <svg width="30" height="30" viewBox="0 0 40 40"><path d="M20 2Q22.9 17.1 38 20Q22.9 22.9 20 38Q17.1 22.9 2 20Q17.1 17.1 20 2Z" fill="#F6C453"/></svg>
+    </div>
+    <div class="label">Искра судьбы</div>
+    <p class="text" id="prediction">✦</p>
+    <p class="sign">С любовью, Eagle Fitness Studio</p>
+  </div>
+
+  <p class="note">Предсказание выпадает только одно, и оно твоё. Сделай скриншот, чтобы не потерять ✨</p>
+
+  <div class="btns">
+    <a class="btn gold" href="coupons.html">🎄 Новогодние купоны</a>
+    <a class="btn line" href="index.html">На сайт студии</a>
+  </div>
+
+  <div class="foot">Eagle Fitness Studio · Кольцово</div>
+</main>
+
+<script>
+var PREDICTIONS = [
+  "В новом году твой кор станет сильнее, чем когда-либо.",
+  "Твои ягодицы заметно округлятся. Зеркало будет в восторге.",
+  "В этом году планка покорится тебе на целую минуту дольше.",
+  "Тебя ждёт тренировка, после которой захочется обнять весь мир.",
+  "В новом году твоя осанка станет королевской.",
+  "Этот год наполнит тебя силой и вдохновением.",
+  "Совсем скоро ты сделаешь упражнение, которое раньше казалось невозможным.",
+  "В этом году мышцы скажут тебе «спасибо». И, возможно, «ой».",
+  "Энергии в этом году хватит на две тренировки подряд.",
+  "Пресс уже проступает. Звёзды видят его раньше тебя.",
+  "В новом году лестница перестанет быть испытанием.",
+  "Тебя ждёт новое любимое направление в студии.",
+  "Твоя выносливость вырастет так, что ты сам(а) удивишься.",
+  "Новый год подарит тебе крылья. Расправь их смело.",
+  "Каждый шаг в этом году будет приближать тебя к цели.",
+  "Спина скажет «спасибо» за каждую тренировку.",
+  "В этом году ты найдёшь свой баланс во всём.",
+  "Год пройдёт в хорошем ритме и с отличным настроением.",
+  "Твои руки станут сильнее. Пакеты из магазина больше не страшны.",
+  "Мотивация будет приходить сама, даже в понедельник.",
+  "В новом году ты найдёшь свой идеальный темп.",
+  "Ты будешь приходить на тренировки с улыбкой, а уходить с ещё большей.",
+  "Этот год станет годом твоих маленьких и больших побед.",
+  "Ноги станут сильными и лёгкими одновременно.",
+  "Скоро ты сделаешь то, чем будешь по-настоящему гордиться.",
+  "Всё, что ты делаешь для себя, обязательно принесёт плоды.",
+  "Твоё дыхание станет ровным даже на самой сложной связке.",
+  "Тренер скажет тебе «вау». И не один раз.",
+  "Мышцы проснутся в тех местах, о которых ты не подозревал(а).",
+  "В новом году ты станешь сильнее и физически, и духом, а за спиной вырастут крылья.",
+  "Твоя сила будет расти с каждым занятием.",
+  "Тебя ждёт тренировка, которую захочется повторить на следующий же день.",
+  "В этом году ты легко удержишь равновесие даже на одной ноге.",
+  "Скоро ты заметишь, что одежда сидит по-новому.",
+  "Твой организм скажет: «Наконец-то!»",
+  "Звёзды предсказывают крепатуру. Приятную.",
+  "Ты будешь спать крепче, а просыпаться бодрее.",
+  "В новом году твои плечи расправятся, а с ними и крылья.",
+  "Каждый новый день будет делать тебя чуточку сильнее.",
+  "В новом году забота о себе станет настоящей радостью.",
+  "Тебя ждёт момент, когда ты почувствуешь: всё идёт правильно.",
+  "Твоя энергия будет вдохновлять людей вокруг.",
+  "Тренировки станут лучшей частью твоей недели.",
+  "Скоро ты удивишь себя силой, о которой не подозревал(а).",
+  "В этом году ты взлетишь выше всех своих ожиданий.",
+  "Твоё тело готово к новым высотам. Время взлетать.",
+  "Ты будешь чувствовать себя легко и уверенно в любом движении.",
+  "В этом году ты влюбишься в то, как двигается твоё тело.",
+  "Пусть этот год станет временем твоего высокого полёта.",
+  "Сил хватит на всё задуманное, и ещё немного останется.",
+  "Твоя ягодичная мышца выйдет на новый уровень. Звёзды аплодируют.",
+  "Скоро ты сделаешь на одно повторение больше, чем вчера. И это только начало.",
+  "В этом году у тебя будет столько энергии, что захочется летать все 12 месяцев.",
+  "Тебя ждёт тренировка, после которой захочется танцевать.",
+  "Этот год принесёт больше поводов улыбаться, чем ты ожидаешь.",
+  "Удача уже идёт к тебе. Просто оставь ей дверь открытой.",
+  "Твоя доброта вернётся к тебе вдвойне.",
+  "Тебя ждёт маленькое чудо в самый обычный день.",
+  "Твоя искра зажжёт кого-то ещё.",
+  "Расправь крылья: этот год создан для твоего полёта 🦅",
+  "В новом году тебя ждёт не стресс, а крепкий пресс."
+];
+
+(function(){
+  var KEY = "eagle_iskra_2027";
+  var idx = null;
+  try {
+    var saved = localStorage.getItem(KEY);
+    if (saved !== null && !isNaN(+saved) && PREDICTIONS[+saved]) idx = +saved;
+  } catch (e) {}
+  if (idx === null) {
+    idx = Math.floor(Math.random() * PREDICTIONS.length);
+    try { localStorage.setItem(KEY, String(idx)); } catch (e) {}
+  }
+  document.getElementById("prediction").textContent = PREDICTIONS[idx];
+
+  // мерцающие звёздочки на фоне
+  var sky = document.getElementById("sky");
+  var path = "M20 2Q22.9 17.1 38 20Q22.9 22.9 20 38Q17.1 22.9 2 20Q17.1 17.1 20 2Z";
+  for (var i = 0; i < 22; i++) {
+    var s = 8 + Math.random() * 18;
+    var el = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    el.setAttribute("viewBox", "0 0 40 40");
+    el.setAttribute("width", s); el.setAttribute("height", s);
+    var x = Math.random() * 14; el.style.left = (Math.random() < .5 ? x : 86 + x - s / 4) + "%";
+    el.style.top = (Math.random() * 100) + "%";
+    el.style.animationDelay = (Math.random() * 3.2) + "s";
+    el.style.animationDuration = (2.4 + Math.random() * 2.4) + "s";
+    el.innerHTML = '<path d="' + path + '" fill="' + (Math.random() < .7 ? '#F6C453' : '#FBF6EC') + '"/>';
+    sky.appendChild(el);
+  }
+})();
+</script>
+</body>
+</html>
