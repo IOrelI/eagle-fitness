@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Новогодний купон — акция Eagle Fitness Studio и Eagle кофейни</title>
-<meta name="description" content="Собирайте новогодние купоны за тренировки, напитки в кофейне, отзывы и сторис. Меняйте их на призы и мерч студии. Условия акции.">
+<title>Новогодний купон — игра Eagle Fitness Studio и Eagle кофейни</title>
+<meta name="description" content="Собирайте новогодние купоны за тренировки, напитки в кофейне, отзывы и сторис. Меняйте их на призы и мерч студии. Условия игры.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
@@ -58,8 +58,8 @@ section h2{font-size:clamp(26px,5vw,36px);color:var(--red)}
 .tasks{list-style:none;margin:28px 0 0;padding:0;background:var(--cream);border:2px solid var(--red);border-radius:18px;overflow:hidden}
 .tasks li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 22px;border-bottom:1.5px solid var(--line)}
 .tasks li:last-child{border-bottom:0}
-.tasks .t{font-weight:500}
-.tasks .t small{display:block;color:var(--muted);font-size:14px;font-weight:500}
+.tasks .t{font-weight:700;min-width:0;overflow-wrap:anywhere}
+.tasks .t small{display:block;margin-top:4px;color:var(--muted);font-size:14px;font-weight:500;line-height:1.45}
 .badge{flex:none;min-width:48px;text-align:center;background:var(--red);color:var(--cream);border-radius:999px;padding:5px 12px;font-weight:700}
 
 /* призы */
@@ -128,25 +128,25 @@ section h2{font-size:clamp(26px,5vw,36px);color:var(--red)}
   <section id="tasks">
     <div class="wrap">
       <h2>Как получить купоны</h2>
-      <p class="lead">Чем больше задание, тем больше купонов вы за него получаете.</p>
+      <p class="lead">Под каждым заданием указано, как часто можно получать купоны. Неделю считаем с понедельника по воскресенье.</p>
       <ul class="tasks">
-        <li><span class="t">Купить абонемент<small>до 31 декабря</small></span><span class="badge">+5</span></li>
-        <li><span class="t">Купить подарочный сертификат в студию</span><span class="badge">+5</span></li>
-        <li><span class="t">Прийти на тренировку<small>с 1 по 8 января</small></span><span class="badge">+2</span></li>
+        <li><span class="t">Купить абонемент<small>За каждый абонемент, купленный до 31 декабря включительно</small></span><span class="badge">+5</span></li>
+        <li><span class="t">Купить подарочный сертификат в студию<small>1 раз в день, даже если купили несколько сертификатов</small></span><span class="badge">+5</span></li>
+        <li><span class="t">Прийти на тренировку с 4 по 8 января<small>1 раз за весь период</small></span><span class="badge">+2</span></li>
         <li><span class="t">Посетить новогодний кинопросмотр</span><span class="badge">+2</span></li>
-        <li><span class="t">Оставить отзыв о студии или кофейне<small>покажите администратору или бариста опубликованный отзыв</small></span><span class="badge">+2</span></li>
-        <li><span class="t">Подруга купила абонемент<small>подруга, которую вы привели; купоны суммируются с +1 за её первый визит</small></span><span class="badge">+2</span></li>
-        <li><span class="t">Сходить на 2 тренировки за неделю</span><span class="badge">+1</span></li>
-        <li><span class="t">Попробовать новогодний напиток в кофейне</span><span class="badge">+1</span></li>
-        <li><span class="t">Выпить протеиновый латте после тренировки</span><span class="badge">+1</span></li>
-        <li><span class="t">Подписаться на наш Instagram</span><span class="badge">+1</span></li>
-        <li><span class="t">Выложить сторис с отметкой студии или кофейни</span><span class="badge">+1</span></li>
-        <li><span class="t">Привести подругу, которая раньше не была в студии</span><span class="badge">+1</span></li>
-        <li><span class="t">Попробовать направление, на которое раньше не ходили</span><span class="badge">+1</span></li>
-        <li><span class="t">Посетить занятие «Хатха-йога»</span><span class="badge">+1</span></li>
-        <li><span class="t">Посетить занятие «Фит-бокс»</span><span class="badge">+1</span></li>
-        <li><span class="t">Посетить занятие «Растяжка + МФР» или «Растяжка»</span><span class="badge">+1</span></li>
-        <li><span class="t">Посетить занятие «Пилатес + растяжка» или «Силовой пилатес»</span><span class="badge">+1</span></li>
+        <li><span class="t">Оставить отзыв о студии или кофейне<small>По 2 купона за отзыв на каждой площадке — на Яндексе и в 2ГИС. Покажите опубликованный отзыв администратору или бариста.</small></span><span class="badge">+2</span></li>
+        <li><span class="t">Подруга купила абонемент<small>За первый абонемент каждой приглашённой подруги. Вы также получаете 1 купон за её первый визит.</small></span><span class="badge">+2</span></li>
+        <li><span class="t">Сходить на 2 тренировки за неделю<small>1 раз в неделю, даже если вы посетили больше двух тренировок</small></span><span class="badge">+1</span></li>
+        <li><span class="t">Попробовать новогодний напиток в кофейне<small>1 раз в день за покупку напитка</small></span><span class="badge">+1</span></li>
+        <li><span class="t">Выпить протеиновый латте после тренировки<small>1 раз в день за покупку латте</small></span><span class="badge">+1</span></li>
+        <li><span class="t">Подписаться на наш Instagram<small>Только если вы впервые подписались во время игры.</small></span><span class="badge">+1</span></li>
+        <li><span class="t">Выложить сторис с отметкой студии или кофейни<small>1 раз в неделю за все сторис и отметки вместе</small></span><span class="badge">+1</span></li>
+        <li><span class="t">Привести подругу, которая раньше не была в студии<small>За первый визит каждой новой подруги</small></span><span class="badge">+1</span></li>
+        <li><span class="t">Попробовать направление, на которое раньше не ходили<small>1 раз в неделю. Каждую неделю выбирайте новое для себя направление.</small></span><span class="badge">+1</span></li>
+        <li><span class="t">Посетить занятие «Хатха-йога»<small>1 раз за игру</small></span><span class="badge">+1</span></li>
+        <li><span class="t">Посетить занятие «Фит - бокс»<small>1 раз за игру</small></span><span class="badge">+1</span></li>
+        <li><span class="t">Посетить занятие «Растяжка + МФР» или «Растяжка»<small>1 купон за игру на оба варианта. Достаточно посетить одно занятие.</small></span><span class="badge">+1</span></li>
+        <li><span class="t">Посетить занятие «Пилатес + растяжка» или «Силовой пилатес»<small>1 купон за игру на оба варианта. Достаточно посетить одно занятие.</small></span><span class="badge">+1</span></li>
       </ul>
     </div>
   </section>
@@ -180,12 +180,16 @@ section h2{font-size:clamp(26px,5vw,36px);color:var(--red)}
 
   <section id="rules">
     <div class="wrap">
-      <h2>Правила акции</h2>
+      <h2>Правила игры</h2>
       <ol class="rules">
         <li>Купоны копятся до 15 января включительно, призы выдаём до 15 февраля включительно.</li>
         <li>На каждом купоне указывают имя и дату выдачи. Купон без имени и даты недействителен.</li>
         <li>Купон действует только для того, кто указан на нём. Передавать купоны другим людям и обмениваться ими нельзя.</li>
-        <li>В один день можно получить несколько купонов за разные действия, например за отзыв и за новогодний напиток. Одно и то же действие в один день засчитывается один раз.</li>
+        <li>Купоны за разные задания складываются. Если вы впервые пришли на хатха-йогу, можно получить купон за новое направление и ещё один за хатха-йогу.</li>
+        <li>Учитываем только посещённые занятия. Недельные лимиты обновляются по понедельникам и не переносятся на следующую неделю.</li>
+        <li>За новогодний напиток и протеиновый латте после тренировки можно получить по купону в один день. Учитываем только оплаченные напитки.</li>
+        <li>За отзыв на Яндексе и отзыв в 2ГИС можно получить по 2 купона.</li>
+        <li>Купон за подписку на Instagram получают только те, кто впервые подписался во время игры. Если вы уже были подписаны, повторная подписка не засчитывается.</li>
         <li>Купоны не обмениваются на деньги и не суммируются с другими скидками и акциями.</li>
         <li>Мерч выдаём, пока он есть в наличии.</li>
         <li>Чтобы получить купон или приз, обратитесь к администратору студии или к бариста в кофейне.</li>
